@@ -24,7 +24,7 @@ pipeline {
 
   environment {
     // ---- edit these for your setup ----
-    REGISTRY_USER   = 'SandhyaAkhil123'
+    REGISTRY_USER   = 'sandhyaakhil123'
     IMAGE_NAME      = "docker.io/${REGISTRY_USER}/demo-app"
     GITOPS_REPO     = 'github.com/SandhyaAkhil123/devops-cicd-gitops.git'
     NODE_IP         = '172.31.45.135'          // reachable from the Jenkins agent
