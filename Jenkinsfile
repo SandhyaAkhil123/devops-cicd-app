@@ -31,8 +31,8 @@ pipeline {
     SIT_URL         = "http://${NODE_IP}:30081"
     UAT_URL         = "http://${NODE_IP}:30082"
     PREPROD_URL     = "http://${NODE_IP}:30083"
-    QA_APPROVERS    = 'qa-team'                   // Jenkins user IDs / groups allowed to approve UAT
-    RM_APPROVERS    = 'release-managers'          // allowed to approve Pre-Prod
+    QA_APPROVERS    = 'qa-user'                   // Jenkins user IDs / groups allowed to approve UAT
+    RM_APPROVERS    = 'rm-user'          // allowed to approve Pre-Prod
     // ------------------------------------
   }
 
