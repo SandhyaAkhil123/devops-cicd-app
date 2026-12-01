@@ -76,7 +76,7 @@ pipeline {
       steps {
         withCredentials([usernamePassword(credentialsId: 'registry-creds', usernameVariable: 'REG_USER', passwordVariable: 'REG_PASS')]) {
           sh '''
-            docker build --build-arg FAIL_HEALTH=${SIMULATE_BAD_RELEASE} -t ${IMAGE_NAME}:${IMAGE_TAG} .
+            docker build --build-arg FAIL_HEALTH=${SIMULATE_BAD_RELEASE} --build-arg APP_VERSION=${IMAGE_TAG} -t ${IMAGE_NAME}:${IMAGE_TAG} .
             echo "$REG_PASS" | docker login -u "$REG_USER" --password-stdin
             docker push ${IMAGE_NAME}:${IMAGE_TAG}
             docker logout

@@ -20,5 +20,7 @@ EXPOSE 8080
 # FAIL_HEALTH exists ONLY for the rollback demo (Jenkins SIMULATE_BAD_RELEASE). Defaults to false.
 ARG FAIL_HEALTH=false
 ENV FAIL_HEALTH=${FAIL_HEALTH}
+ARG APP_VERSION=dev
+ENV APP_VERSION=${APP_VERSION}
 
 CMD ["gunicorn", "--bind", "0.0.0.0:8080", "--workers", "2", "app.main:app"]
